@@ -1,5 +1,4 @@
 
-
 <h1 align="center">Open-source-Practice</h1>
 <div align="center">
   
@@ -120,7 +119,6 @@ You can ask questions by raising an [issue](https://github.com/GSSoC24/being-an-
 ```bash
   git add README.md
 ```
-
 or
 
 ```bash
@@ -153,7 +151,6 @@ nothing to commit, working tree clean
 ```bash
   git push origin <name-of-your-branch>
 ```
-
 or
 
 ```bash
